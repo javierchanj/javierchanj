@@ -21,7 +21,7 @@ Full-stack developer building web apps, AI-powered tools, and low-level systems 
 <code><img height="20" alt="postgresql" src="https://raw.githubusercontent.com/github/explore/main/topics/postgresql/postgresql.png"></code>
 <code><img height="20" alt="docker" src="https://raw.githubusercontent.com/github/explore/main/topics/docker/docker.png"></code>
 
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=javierchanj&show_icons=true&count_private=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Javier's GitHub stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=javierchanj&layout=compact&langs_count=8&theme=buefy&hide_border=true" alt="Top languages" /> |
+| <img align="center" src="https://github-readme-stats.vercel.app/api?username=javierchanj&show_icons=true&count_private=true&include_all_commits=true&theme=buefy&hide_border=true&hide_rank=true" alt="Javier's GitHub stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=javierchanj&layout=compact&langs_count=8&theme=buefy&hide_border=true" alt="Top languages" /> |
 | ------------- | ------------- |
 
 #### Top Repositories
