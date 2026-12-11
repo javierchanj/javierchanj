@@ -1,0 +1,26 @@
+name: bonsai
+
+on:
+  schedule:
+    - cron: '0 3 * * *'      # grow once a day at 03:00 UTC
+  workflow_dispatch:          # + manual "Run workflow" button
+  push:
+    branches: [main]          # regrow when the profile changes
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bonsai
+  cancel-in-progress: true
+
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: egorthinks/git-bonsai@main
+        with:
+          # add a BONSAI_TOKEN secret (PAT) to count private contributions; falls back to the default token
+          github-token: ${{ secrets.BONSAI_TOKEN || github.token }}
