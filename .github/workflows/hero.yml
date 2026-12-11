@@ -1,0 +1,34 @@
+name: hero
+
+on:
+  schedule:
+    - cron: '0 3 * * *'      # level up once a day at 03:00 UTC
+  workflow_dispatch:          # + manual "Run workflow" button
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hero
+  cancel-in-progress: true
+
+jobs:
+  hero:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: javierchanj/git-hero@main
+        with:
+          # add a HERO_TOKEN secret (PAT) to count private contributions; falls back to the default token
+          github-token: ${{ secrets.HERO_TOKEN || github.token }}
+          # character creation; leave empty to keep the look picked from your username
+          # body: male              # female, male
+          # skin: light             # light, amber, olive, bronze, brown, black
+          # hair: messy1            # bangs, bob, long, pixie, ponytail, pigtails, spiked, messy1, princess, curly_short
+          # hair-color: dark brown  # blonde, dark brown, black, pink, violet, blue, platinum, ginger, rose, green
+          # eyes: brown             # blue, brown, green, purple, gray
+          # glasses: none           # none, round
+          # pet: slime              # slime, bee, bat (shows up at a 100-day streak)

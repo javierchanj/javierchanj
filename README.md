@@ -1,6 +1,6 @@
 <!--
   javierchanj / javierchanj  —  GitHub profile README
-  Centerpiece: git-bonsai GIF, grown daily by .github/workflows/bonsai.yml
+  Centerpiece: git-hero card, levelled up daily by .github/workflows/hero.yml
 -->
 
 <h1 align="center">
@@ -13,15 +13,12 @@
   <em>Full-stack&nbsp;·&nbsp;AI-powered&nbsp;tools&nbsp;·&nbsp;Low-level&nbsp;systems</em>
 </p>
 
-<!-- ── my git-bonsai — grows a little every day ───────────────────────────── -->
+<!-- ── my git-hero — levels up every day ─────────────────────────────────── -->
 <p align="center">
-  <img src="output/bonsai-growth.gif" width="384" alt="my git-bonsai — a pixel-art tree grown from my GitHub history" />
+  <img src="output/hero.svg" width="768" alt="my git-hero — a pixel-art RPG hero levelled up by my GitHub history" />
 </p>
 <p align="center">
-  <sub>🌿 A one-of-a-kind pixel-art bonsai, grown procedurally from my GitHub history · <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a></sub>
-</p>
-<p align="center">
-  <a href="https://github.com/egorthinks/git-bonsai"><img alt="grown with git-bonsai" src="https://img.shields.io/badge/🌳_grown_with-git--bonsai-2ea44f" /></a>
+  <sub>⚔️ A pixel-art RPG hero that levels up with my GitHub history · <a href="https://github.com/javierchanj/git-hero">git-hero</a></sub>
 </p>
 
 ---
@@ -83,10 +80,3 @@ currently: shipping projects in the open
 <p align="center">
   <img alt="profile views" src="https://komarev.com/ghpvc/?username=javierchanj&style=flat-square&color=6CC24A&label=profile+views" />
 </p>
-
-<!-- ── the bonsai, swaying in the wind ────────────────────────────────────── -->
-<p align="center">
-  <img src="output/bonsai.gif" width="384" alt="my git-bonsai swaying in the wind" />
-</p>
-
-<p align="center"><sub>🌿 the bonsai above grows a little every day — come back and watch it branch out</sub></p>
